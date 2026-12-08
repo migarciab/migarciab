@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 420">
+<title>ADAPTA IA · Lockup horizontal · Gate 3B.3 v0.2</title>
+<desc>Isotipo Ruta E + wordmark propietario + descriptor.</desc>
+<rect width="1320" height="420" fill="#FFFFFF"/>
+<g transform="translate(40,45) scale(1.3333333333333333)">
+<defs>
+<linearGradient id="d1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#082D3B"/><stop offset=".65" stop-color="#0C6478"/><stop offset="1" stop-color="#2A9D9F"/></linearGradient>
+<linearGradient id="d2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0B5060"/><stop offset=".6" stop-color="#2A9D9F"/><stop offset="1" stop-color="#8FBEAB"/></linearGradient>
+<linearGradient id="d3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#237F87"/><stop offset=".6" stop-color="#8FBEAB"/><stop offset="1" stop-color="#C9DDD0"/></linearGradient>
+</defs>
+
+
+<g id="ribbons">
+<path d="M50 205 C59 153 91 110 149 82 C158 78 166 75 174 74 C151 96 123 122 98 148 C76 171 60 190 50 205 Z" fill="url(#d1)"/>
+<path d="M51 205 C75 169 105 139 145 116 C154 111 164 108 181 104 C159 124 134 143 108 164 C85 181 65 196 51 205 Z" fill="url(#d2)"/>
+<path d="M66 194 C104 163 150 121 193 68 C204 55 211 37 215 20 C218 66 197 104 166 135 C135 166 98 185 66 194 Z" fill="url(#d3)"/>
+<path d="M51 205 C83 182 117 163 157 149 C166 146 173 143 181 140 C160 157 134 171 105 183 C82 193 64 201 51 205 Z" fill="url(#d1)"/>
+<path d="M52 205 C86 193 124 182 165 171 C174 169 180 166 183 164 C164 181 136 191 107 198 C82 203 63 206 52 205 Z" fill="url(#d2)"/>
+<path d="M53 205 C83 205 111 202 134 198 C112 208 81 211 53 205 Z" fill="url(#d3)"/>
+</g>
+<g id="veins" fill="none" stroke-linecap="round">
+<path d="M50 205 C88 160 132 116 173 75 C192 56 207 35 216 19" stroke="#2A9D9F" stroke-width="1.7"/>
+<path d="M53 202 C85 173 119 146 151 124 C161 117 174 109 184 104" stroke="#082D3B" stroke-width="1.6"/>
+<path d="M56 201 C96 175 132 158 160 149 C170 146 176 143 181 140" stroke="#2A9D9F" stroke-width="1.5"/>
+<path d="M57 203 C101 190 141 177 169 169 C176 167 180 165 183 164" stroke="#0E6F83" stroke-width="1.5"/>
+<path d="M56 205 C84 204 109 201 134 198" stroke="#66AAA4" stroke-width="1.5"/>
+<path d="M181 140 C197 131 209 119 219 108" stroke="#2A9D9F" stroke-width="1.3"/>
+<path d="M183 164 C198 151 211 130 219 108" stroke="#2A9D9F" stroke-width="1.3"/>
+</g>
+<g id="nodes">
+<circle cx="173" cy="75" r="4.2" fill="#082D3B"/>
+<circle cx="184" cy="104" r="4.2" fill="#0E586A"/>
+<circle cx="181" cy="140" r="4.0" fill="#2A9D9F"/>
+<circle cx="183" cy="164" r="4.0" fill="#188697"/>
+<circle cx="134" cy="198" r="4.1" fill="#66AAA4"/>
+<circle cx="219" cy="108" r="3.8" fill="#D4B06A"/>
+</g>
+</g>
+<g transform="translate(420,115) scale(1.266025641025641)"><g id="wordmark-propietario">
+    <path d="M0,100 L34,8 L68,100" 
+          fill="none" stroke="#082D3B" stroke-width="10" 
+          stroke-linecap="square" stroke-linejoin="miter"/>
+    
+    <path d="M84,100 L84,8
+             M84,8 C130,8 154,22 154,54
+             C154,84 130,100 84,100"
+          fill="none" stroke="#082D3B" stroke-width="10"
+          stroke-linecap="square" stroke-linejoin="round"/>
+    
+    <path d="M172,100 L206,8 L240,100" 
+          fill="none" stroke="#082D3B" stroke-width="10" 
+          stroke-linecap="square" stroke-linejoin="miter"/>
+    
+    <path d="M256,100 L256,8
+             M256,8 C298,8 320,18 320,46
+             C320,68 299,74 256,74"
+          fill="none" stroke="#082D3B" stroke-width="10"
+          stroke-linecap="square" stroke-linejoin="round"/>
+    
+    <path d="M338,8 L404,8
+             M371,8 L371,100"
+          fill="none" stroke="#082D3B" stroke-width="10"
+          stroke-linecap="square" stroke-linejoin="miter"/>
+    
+    <path d="M418,100 L452,8 L486,100" 
+          fill="none" stroke="#082D3B" stroke-width="10"
+          stroke-linecap="square" stroke-linejoin="miter"/>
+    
+    <path d="M522,8 L522,100"
+          fill="none" stroke="#2A9D9F" stroke-width="10"
+          stroke-linecap="square"/>
+    
+    <path d="M552,100 L586,8 L620,100" 
+          fill="none" stroke="#2A9D9F" stroke-width="10"
+          stroke-linecap="square" stroke-linejoin="miter"/>
+    </g></g>
+<text x="810" y="302" text-anchor="middle" fill="#082D3B"
+      font-family="Arial, Helvetica, sans-serif" font-size="31" letter-spacing="8">THINK-AND-DO TANK</text>
+</svg>
